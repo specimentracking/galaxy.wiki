@@ -18,4 +18,4 @@ Due to the proof-of-concept state of the project the initialization of specimen 
     "encoded_role_id=f597429621d6eb2b" //the one you found in the previous step
     ```
 
-1. Next step would involve modifying specimen-model.js but I am currently working on providing a UI for this step
+1. Next step would involve modifying specimen-model.js but I am currently working on providing a UI for this step as it would require too much overhead for the admin
