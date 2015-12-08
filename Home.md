@@ -12,10 +12,10 @@ Due to the proof-of-concept state of the project the initialization of specimen 
   * this step does not have interface yet
     * you need to obtain the encoded role ID by visiting yourgalaxyURL/api/roles
     * then create the project via POSTing to /api/projects, it should contain these attributes:
-```
-"key=API_KEY" //provide your api key (admin)
-"name=child_obesity" //select any name
-"encoded_role_id=f597429621d6eb2b" //the one you found in the previous step
-```
+    ```
+    "key=API_KEY" //provide your api key (admin)
+    "name=child_obesity" //select any name
+    "encoded_role_id=f597429621d6eb2b" //the one you found in the previous step
+    ```
 
-1 Next step would involve modifying specimen-model.js but I am currently working on providing a UI for this step
+1. Next step would involve modifying specimen-model.js but I am currently working on providing a UI for this step
