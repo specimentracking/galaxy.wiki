@@ -3,7 +3,7 @@ This wiki assumes you are familiar with setting up clean Galaxy and focuses only
 
 
 ## Initialization
-Due to the proof-of-concept state of the project the initialization of specimen tracking is partially manual and requires an administrator with access to the DB.
+Due to the proof-of-concept state of the project the initialization of specimen tracking is partially manual and requires an administrator.
 
 1. Create a role for your project (through the admin UI)
   * associate selected users with this role
