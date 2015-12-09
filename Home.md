@@ -17,5 +17,6 @@ Due to the proof-of-concept state of the project the initialization of specimen 
     "name=child_obesity" //select any name
     "encoded_role_id=f597429621d6eb2b" //the one you found in the previous step
     ```
+    You can use the provided python script: https://github.com/specimentracking/galaxy/blob/specimen_tracking_15.10/scripts/api/specimen_tracking_create_project.py
 
 1. Next step would involve modifying specimen-model.js but I am currently working on providing a UI for this step as it would require too much overhead for the admin
